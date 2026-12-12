@@ -2,7 +2,7 @@
 
 An interactive 3D portfolio website for a Java and MERN stack developer, built with React, Three.js and Tailwind CSS.
 
-**Live site:** [https://your-project.vercel.app](https://portfolio-ten-tawny-54.vercel.app/)
+**Live site:** https://portfolio-ten-tawny-54.vercel.app/
 
 ## Features
 
